@@ -1,2 +1,4 @@
 *.txt
+devices.csv
+backups/
 venv/
