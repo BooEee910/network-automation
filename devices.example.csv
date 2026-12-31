@@ -1,3 +1,4 @@
 host,device_type,credential
 192.0.2.10,mikrotik_routeros,lab-routers
 192.0.2.11,mikrotik_routeros,lab-routers
+192.0.2.12,linux,lab-prox

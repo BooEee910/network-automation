@@ -15,8 +15,10 @@ from netmiko.exceptions import (
     NetmikoTimeoutException,
 )
 
+# Maps each device type to the command that prints its config.
 BACKUP_COMMANDS = {
-    "mikrotik_routeros": "/export"
+    "mikrotik_routeros": "/export",
+    "linux": "ip address",
 }
 
 # Connects to one device, exports its config, and saves it to a file.
